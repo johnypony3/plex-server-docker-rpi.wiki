@@ -1,0 +1,1 @@
+this repo is not active, please see fork here: https://github.com/johnypony3/plex-server-docker-rpi
